@@ -1,1 +1,1 @@
-Welcome to the mavros wiki!
+Welcome to the mavros wiki! :)
